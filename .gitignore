@@ -1,0 +1,95 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+
+# =========================
+# Built application files
+# =========================
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# =========================
+# Gradle files
+# =========================
+.gradle/
+build/
+*/build/
+
+# Local Gradle cache
+.gradle-cache/
+
+# =========================
+# Local configuration
+# =========================
+local.properties
+
+# =========================
+# IDE files (Android Studio / IntelliJ)
+# =========================
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Generated files
+# =========================
+captures/
+.externalNativeBuild/
+.cxx/
+
+# =========================
+# NDK
+# =========================
+obj/
+*.so
+
+# =========================
+# Firebase / Google Services (optional)
+# =========================
+google-services.json
+
+# =========================
+# Keystore files (IMPORTANT - never commit these)
+# =========================
+*.jks
+*.keystore
+
+# =========================
+# Android Studio Navigation editor temp files
+# =========================
+.navigation/
+
+# =========================
+# Kotlin
+# =========================
+*.kotlin_module
+
+# =========================
+# Misc
+# =========================
+*.hprof
